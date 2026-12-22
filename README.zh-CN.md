@@ -8,8 +8,10 @@
 [![.github/workflows/ci.yaml](https://github.com/BUPT-OS/RROS/actions/workflows/ci.yaml/badge.svg)](https://github.com/BUPT-OS/RROS/actions/workflows/ci.yaml)
 [![Zulip chat](https://img.shields.io/badge/chat-on%20zulip-brightgreen)](https://rros.zulipchat.com/)
 ![RROS](https://img.shields.io/badge/RROS-0.0.1-orange)
-[![en](https://img.shields.io/badge/lang-en-yellow.svg)](README.md)
-[![zh](https://img.shields.io/badge/lang-Chinese-yellow.svg)](README.zh.md)
+[![Total views](https://raw.githubusercontent.com/OPEN-TianSuan/.github/main/traffic/RROS.svg)](https://github.com/OPEN-TianSuan/.github/blob/main/traffic/RROS.csv "Cumulative recorded repository views; updated hourly")
+[![README](https://img.shields.io/badge/README-English-blue?style=flat-square)](README.md)
+
+[English](README.md) | **Chinese**
 
 RROS（Rust实时操作系统）是一个双内核操作系统，由实时内核（使用Rust编写）和通用内核（Linux）组成。 RROS几乎可以兼容所有的Linux程序，并提供比RT Linux更好的实时性能。RROS目前正在作为在轨卫星载荷的操作系统进行实验[“天算星座”项目](http://www.tiansuan.org.cn/)。
 

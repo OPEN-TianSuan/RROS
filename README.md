@@ -8,8 +8,10 @@
 [![.github/workflows/ci.yaml](https://github.com/BUPT-OS/RROS/actions/workflows/ci.yaml/badge.svg)](https://github.com/BUPT-OS/RROS/actions/workflows/ci.yaml)
 [![Zulip chat](https://img.shields.io/badge/chat-on%20zulip-brightgreen)](https://rros.zulipchat.com/)
 ![RROS](https://img.shields.io/badge/RROS-0.0.1-orange)
-[![en](https://img.shields.io/badge/lang-en-yellow.svg)](README.md)
-[![zh](https://img.shields.io/badge/lang-Chinese-yellow.svg)](README.zh.md)
+[![Total views](https://raw.githubusercontent.com/OPEN-TianSuan/.github/main/traffic/RROS.svg)](https://github.com/OPEN-TianSuan/.github/blob/main/traffic/RROS.csv "Cumulative recorded repository views; updated hourly")
+[![README](https://img.shields.io/badge/README-Chinese-blue?style=flat-square)](README.zh-CN.md)
+
+**English** | [Chinese](README.zh-CN.md)
 
 
 RROS is a dual-kernel OS, consisting of a real-time kernel (in Rust) and a general-purpose kernel (Linux). RROS is compatible with almost all native Linux programs and offers real-time performance superior to RT-Linux. It is also being experimented with as the host OS for in-orbit satellites ([Tiansuan Project](http://www.tiansuan.org.cn/)).
